@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linguistics Program | Bridging Theory and Practice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Progress Indicator -->
+    <div class="progress-indicator">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <nav class="container flex-between">
+            <a href="#" class="logo">Linguistics Program</a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" class="nav-link active" data-section="overview">Overview</a></li>
+                <li><a href="#" class="nav-link" data-section="philosophy">Philosophy</a></li>
+                <li><a href="#" class="nav-link" data-section="objectives">Objectives</a></li>
+                <li><a href="#" class="nav-link" data-section="modules">Modules</a></li>
+                <li><a href="#" class="nav-link" data-section="pedagogy">Pedagogy</a></li>
+                <li><a href="#" class="nav-link" data-section="assessment">Assessment</a></li>
+                <li><a href="#" class="nav-link" data-section="document">Workbook</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle mobile menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="heading-xl">Bridging Theory and Practice</h1>
+            <p>A revolutionary linguistics curriculum designed to address the evolving needs of 21st-century language learners through immersive, practical experiences that foster intuitive understanding of linguistic principles.</p>
+            
+            <div class="hero-stats">
+                <div class="stat-item" style="cursor: pointer;" onclick="showSection('modules')">
+                    <span class="stat-number">Comprehensive</span>
+                    <span class="stat-label">Module System</span>
+                </div>
+                <div class="stat-item" style="cursor: pointer;" onclick="showSection('document')">
+                    <span class="stat-number">Engaging</span>
+                    <span class="stat-label">Learning Activities</span>
+                </div>
+                <div class="stat-item" style="cursor: pointer;" onclick="showSection('assessment')">
+                    <span class="stat-number">Diverse</span>
+                    <span class="stat-label">Assessment Methods</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Container -->
+    <div class="container">
+        <!-- Overview Section -->
+        <section id="overview" class="section active">
+            <div class="section-header">
+                <h2 class="heading-lg">Program Overview</h2>
+                <p class="section-description">Transforming linguistic education through practical application and theoretical understanding</p>
+            </div>
+            <div class="section-content">
+                <div class="grid grid-2">
+                    <div>
+                        <h3 class="heading-md">Our Mission</h3>
+                        <p class="body-md">This document outlines a revised and updated curriculum for the Introduction to Linguistics program, designed to address the evolving needs of language learners in the 21st century. Recognizing the critical gap between theoretical linguistic knowledge and practical language application, this program aims to integrate foundational linguistic concepts with functional, real-world communication skills.</p>
+                    </div>
+                    <div>
+                        <h3 class="heading-md">Core Philosophy</h3>
+                        <p class="body-md">The core philosophy is to foster a dynamic learning environment where students subtly acquire theoretical understanding through immersive, practical experiences, thereby enhancing their ability to navigate and utilize language effectively in diverse contexts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section id="philosophy" class="section">
+            <div class="section-header">
+                <h2 class="heading-lg">Program Philosophy</h2>
+                <p class="section-description">Embracing language as a living, evolving entity</p>
+            </div>
+            <div class="section-content">
+                <div class="grid grid-2">
+                    <div>
+                        <h3 class="heading-md">Dynamic Approach</h3>
+                        <p class="body-md">Language is a living, evolving entity, deeply intertwined with culture and human interaction. This program moves beyond a rigid, rule-based approach to language education, embracing flexibility, exploration, and practical application.</p>
+                    </div>
+                    <div>
+                        <h3 class="heading-md">Student Empowerment</h3>
+                        <p class="body-md">Students will be empowered with the free will to explore language in its functional dimensions, simulating realistic situations and engaging with language as it is used in contemporary society. Theoretical insights will emerge organically from practical engagement, ensuring that students develop an intuitive grasp of linguistic principles before formal didactic exposure.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Objectives Section -->
+        <section id="objectives" class="section">
+            <div class="section-header">
+                <h2 class="heading-lg">Core Objectives</h2>
+                <p class="section-description">What students will achieve upon completion of this program</p>
+            </div>
+            <div class="section-content">
+                <div class="grid grid-2">
+                    <div class="objective-item">
+                        <div class="objective-title">
+                            <span class="objective-icon">1</span>
+                            Apply foundational concepts
+                        </div>
+                        <p class="body-sm">Apply foundational linguistic concepts (phonetics, phonology, morphology, syntax, semantics, pragmatics, sociolinguistics) to real-world language use.</p>
+                    </div>
+                    <div class="objective-item">
+                        <div class="objective-title">
+                            <span class="objective-icon">2</span>
+                            Analyze authentic contexts
+                        </div>
+                        <p class="body-sm">Analyze and interpret language in various authentic contexts, including digital media, everyday conversations, and professional settings.</p>
+                    </div>
+                    <div class="objective-item">
+                        <div class="objective-title">
+                            <span class="objective-icon">3</span>
+                            Develop communication skills
+                        </div>
+                        <p class="body-sm">Develop practical communication skills (listening, speaking, reading, writing) through task-based and project-based learning.</p>
+                    </div>
+                    <div class="objective-item">
+                        <div class="objective-title">
+                            <span class="objective-icon">4</span>
+                            Critical engagement
+                        </div>
+                        <p class="body-sm">Engage critically with the dynamic relationship between language, culture, and society.</p>
+                    </div>
+                    <div class="objective-item">
+                        <div class="objective-title">
+                            <span class="objective-icon">5</span>
+                            Utilize linguistic tools
+                        </div>
+                        <p class="body-sm">Utilize linguistic tools and strategies to enhance their own language learning and problem-solving abilities.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modules Section -->
+        <section id="modules" class="section">
+            <div class="section-header">
+                <h2 class="heading-lg">Program Modules</h2>
+                <p class="section-description">Structured thematic modules blending theoretical exploration with practical application</p>
+            </div>
+            <div class="section-content">
+                <div class="grid grid-2">
+                    <div class="card module-card" data-module="1">
+                        <div class="card-content">
+                            <div class="module-header">
+                                <div class="module-number">1</div>
+                                <div>
+                                    <h4 class="module-title heading-md">The Dynamic Nature of Language</h4>
+                                    <p class="body-sm">Explore the fundamental properties of human language through contemporary phenomena like internet slang and social media communication.</p>
+                                </div>
+                                <span class="expand-icon">↓</span>
+                            </div>
+                        </div>
+                        <div class="module-details" id="module1">
+                            <h4 class="heading-md">Theoretical Focus</h4>
+                            <p class="body-sm">Properties of human language (arbitrariness, duality of patterning, displacement, productivity, cultural transmission), language vs. communication, basic concepts of language acquisition.</p>
+                            
+                            <h4 class="heading-md" style="margin-top: var(--spacing-lg);">Practical Applications</h4>
+                            <ul class="activity-list">
+                                <li class="activity-item">
+                                    <div class="activity-name">"Language in the Wild" Scavenger Hunt</div>
+                                    <div class="activity-description">Document examples of language use that exemplify specific linguistic properties</div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-name">"Emoji Linguistics"</div>
+                                    <div class="activity-description">Analyze how emojis function as communication and their linguistic properties</div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-name">"My Language Journey" Journal</div>
+                                    <div class="activity-description">Reflective documentation of language observations and flexibility</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card module-card" data-module="2">
+                        <div class="card-content">
+                            <div class="module-header">
+                                <div class="module-number">2</div>
+                                <div>
+                                    <h4 class="module-title heading-md">Sounds of Language</h4>
+                                    <p class="body-sm">Master pronunciation through minimal pairs, accent analysis, and phonetic transcription of real-world speech.</p>
+                                </div>
+                                <span class="expand-icon">↓</span>
+                            </div>
+                        </div>
+                        <div class="module-details" id="module2">
+                            <h4 class="heading-md">Theoretical Focus</h4>
+                            <p class="body-sm">Phonetics (articulatory phonetics, IPA, place and manner of articulation), Phonology (phonemes, allophones, suprasegmental features).</p>
+                            
+                            <h4 class="heading-md" style="margin-top: var(--spacing-lg);">Practical Applications</h4>
+                            <ul class="activity-list">
+                                <li class="activity-item">
+                                    <div class="activity-name">"Minimal Pair Challenge"</div>
+                                    <div class="activity-description">Listen to and produce minimal pairs to sharpen phoneme discrimination</div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-name">"Accent Detective"</div>
+                                    <div class="activity-description">Analyze different English accents from media clips</div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-name">"My Voice, My Identity"</div>
+                                    <div class="activity-description">Record and analyze personal pronunciation patterns</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card module-card" data-module="3">
+                        <div class="card-content">
+                            <div class="module-header">
+                                <div class="module-number">3</div>
+                                <div>
+                                    <h4 class="module-title heading-md">Building Blocks of Meaning</h4>
+                                    <p class="body-sm">Deconstruct complex words and analyze sentence structures in authentic texts to understand morphology and syntax.</p>
+                                </div>
+                                <span class="expand-icon">↓</span>
+                            </div>
+                        </div>
+                        <div class="module-details" id="module3">
+                            <h4 class="heading-md">Theoretical Focus</h4>
+                            <p class="body-sm">Morphology (morphemes, word formation processes), Syntax (constituency, phrase structure rules, grammatical relations).</p>
+                            
+                            <h4 class="heading-md" style="margin-top: var(--spacing-lg);">Practical Applications</h4>
+                            <ul class="activity-list">
+                                <li class="activity-item">
+                                    <div class="activity-name">"Word Dissection Lab"</div>
+                                    <div class="activity-description">Dissect complex words into constituent morphemes</div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-name">"Sentence Architect"</div>
+                                    <div class="activity-description">Construct and analyze various sentence structures</div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-name">"Grammar in Action: App Review"</div>
+                                    <div class="activity-description">Analyze language learning apps' grammatical approaches</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card module-card" data-module="4">
+                        <div class="card-content">
+                            <div class="module-header">
+                                <div class="module-number">4</div>
+                                <div>
+                                    <h4 class="module-title heading-md">Meaning in Context</h4>
+                                    <p class="body-sm">Analyze how context shapes meaning through speech acts, implicature, and pragmatic strategies in real conversations.</p>
+                                </div>
+                                <span class="expand-icon">↓</span>
+                            </div>
+                        </div>
+                        <div class="module-details" id="module4">
+                            <h4 class="heading-md">Theoretical Focus</h4>
+                            <p class="body-sm">Semantics (lexical and sentential meaning, ambiguity), Pragmatics (speech acts, implicature, politeness principles).</p>
+                            
+                            <h4 class="heading-md" style="margin-top: var(--spacing-lg);">Practical Applications</h4>
+                            <ul class="activity-list">
+                                <li class="activity-item">
+                                    <div class="activity-name">"Decoding Double Meanings"</div>
+                                    <div class="activity-description">Analyze ambiguous sentences and context resolution</div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-name">"Speech Act Scenario"</div>
+                                    <div class="activity-description">Role-play real-life communication scenarios</div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-name">"The Art of Persuasion"</div>
+                                    <div class="activity-description">Analyze persuasive language in media and politics</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card module-card" data-module="5">
+                        <div class="card-content">
+                            <div class="module-header">
+                                <div class="module-number">5</div>
+                                <div>
+                                    <h4 class="module-title heading-md">Language and Society</h4>
+                                    <p class="body-sm">Investigate linguistic diversity, code-switching, and the impact of globalization on language variation.</p>
+                                </div>
+                                <span class="expand-icon">↓</span>
+                            </div>
+                        </div>
+                        <div class="module-details" id="module5">
+                            <h4 class="heading-md">Theoretical Focus</h4>
+                            <p class="body-sm">Language variation (dialects, sociolects), language and identity, language contact, language change.</p>
+                            
+                            <h4 class="heading-md" style="margin-top: var(--spacing-lg);">Practical Applications</h4>
+                            <ul class="activity-list">
+                                <li class="activity-item">
+                                    <div class="activity-name">"Dialect Map Exploration"</div>
+                                    <div class="activity-description">Explore regional variations in English</div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-name">"Code-Switching in Action"</div>
+                                    <div class="activity-description">Analyze bilingual communication patterns</div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-name">"Language and Identity Interview"</div>
+                                    <div class="activity-description">Interview diverse speakers about language attitudes</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card module-card" data-module="6">
+                        <div class="card-content">
+                            <div class="module-header">
+                                <div class="module-number">6</div>
+                                <div>
+                                    <h4 class="module-title heading-md">Language in Action</h4>
+                                    <p class="body-sm">Design language learning activities and explore AI applications in language processing and education.</p>
+                                </div>
+                                <span class="expand-icon">↓</span>
+                            </div>
+                        </div>
+                        <div class="module-details" id="module6">
+                            <h4 class="heading-md">Theoretical Focus</h4>
+                            <p class="body-sm">Applied linguistics, language teaching methodologies, language and technology, language assessment.</p>
+                            
+                            <h4 class="heading-md" style="margin-top: var(--spacing-lg);">Practical Applications</h4>
+                            <ul class="activity-list">
+                                <li class="activity-item">
+                                    <div class="activity-name">"Designing a Mini-Lesson"</div>
+                                    <div class="activity-description">Create practical language lessons for specific audiences</div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-name">"AI and Language Learning"</div>
+                                    <div class="activity-description">Evaluate AI-powered language learning tools</div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-name">"The Language Solution"</div>
+                                    <div class="activity-description">Propose solutions to real-world language problems</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pedagogy Section -->
+        <section id="pedagogy" class="section">
+            <div class="section-header">
+                <h2 class="heading-lg">Pedagogical Approaches</h2>
+                <p class="section-description">Innovative teaching methodologies for effective learning</p>
+            </div>
+            <div class="section-content">
+                <div class="grid grid-3">
+                    <div class="approach-item">
+                        <div class="approach-title">
+                            <span class="approach-icon">TBL</span>
+                            Task-Based Learning
+                        </div>
+                        <p class="body-sm">Students engage in meaningful tasks that require authentic language use.</p>
+                    </div>
+                    <div class="approach-item">
+                        <div class="approach-title">
+                            <span class="approach-icon">PBL</span>
+                            Project-Based Learning
+                        </div>
+                        <p class="body-sm">Extended projects allow for deep exploration and application of linguistic concepts.</p>
+                    </div>
+                    <div class="approach-item">
+                        <div class="approach-title">
+                            <span class="approach-icon">CLT</span>
+                            Communicative Language Teaching
+                        </div>
+                        <p class="body-sm">Emphasis on interaction and communication in real-world contexts.</p>
+                    </div>
+                    <div class="approach-item">
+                        <div class="approach-title">
+                            <span class="approach-icon">EL</span>
+                            Experiential Learning
+                        </div>
+                        <p class="body-sm">Learning by doing, with theoretical insights emerging from practical engagement.</p>
+                    </div>
+                    <div class="approach-item">
+                        <div class="approach-title">
+                            <span class="approach-icon">TI</span>
+                            Technology Integration
+                        </div>
+                        <p class="body-sm">Leveraging digital tools and resources for enhanced learning and authentic exposure.</p>
+                    </div>
+                    <div class="approach-item">
+                        <div class="approach-title">
+                            <span class="approach-icon">RP</span>
+                            Reflective Practice
+                        </div>
+                        <p class="body-sm">Encouraging students to critically analyze their own language use and learning process.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Assessment Section -->
+        <section id="assessment" class="section">
+            <div class="section-header">
+                <h2 class="heading-lg">Assessment Methods</h2>
+                <p class="section-description">Continuous and multifaceted evaluation focusing on process and product</p>
+            </div>
+            <div class="section-content">
+                <div class="grid grid-2">
+                    <div class="approach-item">
+                        <div class="approach-title">
+                            <span class="approach-icon">PT</span>
+                            Practical Tasks and Activities
+                        </div>
+                        <p class="body-sm">Performance on in-class and homework assignments.</p>
+                    </div>
+                    <div class="approach-item">
+                        <div class="approach-title">
+                            <span class="approach-icon">PW</span>
+                            Project Work
+                        </div>
+                        <p class="body-sm">Quality and depth of individual and group projects.</p>
+                    </div>
+                    <div class="approach-item">
+                        <div class="approach-title">
+                            <span class="approach-icon">P</span>
+                            Portfolios
+                        </div>
+                        <p class="body-sm">Collection of student work demonstrating progress and application of concepts.</p>
+                    </div>
+                    <div class="approach-item">
+                        <div class="approach-title">
+                            <span class="approach-icon">PD</span>
+                            Presentations and Discussions
+                        </div>
+                        <p class="body-sm">Active participation and ability to articulate linguistic insights.</p>
+                    </div>
+                    <div class="approach-item">
+                        <div class="approach-title">
+                            <span class="approach-icon">RJ</span>
+                            Reflective Journals
+                        </div>
+                        <p class="body-sm">Critical self-assessment of learning experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Document Section -->
+        <section id="document" class="section">
+            <div class="section-header">
+                <h2 class="heading-lg">Complete Program Workbook</h2>
+                <p class="section-description">Interactive learning activities and exercises you can start using today</p>
+            </div>
+            <div class="section-content">
+                <div class="document-viewer">
+                    <div class="document-header">
+                        <div class="document-icon">📚</div>
+                        <h3 class="heading-md">Interactive Learning Workbook</h3>
+                        <p class="body-md">Hands-on activities and exercises to master linguistics concepts</p>
+                    </div>
+                    
+                    <div class="document-content">
+                        <div style="text-align: center; margin-bottom: var(--spacing-xl);">
+                            <h1 class="heading-lg">Linguistics Program Workbook</h1>
+                            <div style="width: 60px; height: 4px; background: linear-gradient(135deg, var(--primary-500), var(--secondary-500)); margin: var(--spacing-md) auto; border-radius: 2px;"></div>
+                            <p style="font-style: italic; color: var(--gray-600); margin-top: var(--spacing-md);">Complete Learning Activities & Exercises</p>
+                        </div>
+                        
+                        <h3>How to Use This Workbook</h3>
+                        <p>This workbook contains hands-on activities, exercises, and projects that will help you understand how language works in the real world. Work through each module at your own pace, complete the activities, and discover the fascinating patterns of human language.</p>
+                        
+                        <div style="background: var(--primary-50); padding: var(--spacing-md); border-radius: var(--radius-md); margin: var(--spacing-md) 0; border-left: 4px solid var(--primary-500);">
+                            <strong>📝 What You'll Need:</strong> Smartphone for recording, notebook for observations, internet access for research activities
+                        </div>
+
+                        <h3>Module 1: The Dynamic Nature of Language</h3>
+                        
+                        <h4>🔍 Activity 1: Language in the Wild Scavenger Hunt</h4>
+                        <p><strong>Your Mission:</strong> Find real examples of language that show how creative and flexible human communication can be.</p>
+                        
+                        <p><strong>What to Do:</strong></p>
+                        <ol>
+                            <li><strong>Arbitrariness:</strong> Find 3 examples where the word doesn't sound like what it means (like "butterfly" doesn't sound like butter or flying)</li>
+                            <li><strong>Creativity:</strong> Find a sentence you've never heard before (from social media, news, conversations)</li>
+                            <li><strong>Cultural Learning:</strong> Find 3 slang words that older generations might not understand</li>
+                            <li><strong>Displacement:</strong> Find someone talking about the past or future, or something not physically present</li>
+                        </ol>
+                        
+                        <p><strong>Record Your Findings:</strong></p>
+                        <ul>
+                            <li>Take screenshots or photos of your examples</li>
+                            <li>Write one sentence explaining why each example shows the language property</li>
+                            <li>Share your favorite finding with someone else</li>
+                        </ul>
+
+                        <h4>😀 Activity 2: Emoji Communication Experiment</h4>
+                        <p><strong>Challenge:</strong> Can you communicate complex ideas using only emojis?</p>
+                        
+                        <p><strong>Try This:</strong></p>
+                        <ol>
+                            <li>Tell the story of your day using only emojis (at least 10 emojis)</li>
+                            <li>Ask a friend to guess what happened</li>
+                            <li>Now try to "translate" this sentence: "I went to the store because we ran out of milk, but they were closed, so I was disappointed."</li>
+                            <li>Compare: What's easier to express with emojis? What's harder?</li>
+                        </ol>
+                        
+                        <p><strong>Reflection Questions:</strong></p>
+                        <ul>
+                            <li>Why do some emojis mean different things to different people?</li>
+                            <li>How do emojis combine to create new meanings?</li>
+                            <li>What can emojis do that words can't? What can words do that emojis can't?</li>
+                        </ul>
+
+                        <h3>Module 2: Sounds of Language</h3>
+                        
+                        <h4>🎵 Activity 3: Accent Detective Challenge</h4>
+                        <p><strong>Your Mission:</strong> Become a detective of sounds and discover how people speak differently.</p>
+                        
+                        <p><strong>What to Do:</strong></p>
+                        <ol>
+                            <li><strong>Collect Voices:</strong> Find 3 different English accents (YouTube, movies, friends)</li>
+                            <li><strong>Listen Carefully:</strong> How do they say these words differently?
+                                <ul>
+                                    <li>"car" - does the 'r' sound different?</li>
+                                    <li>"dance" - does it rhyme with "pants" or "France"?</li>
+                                    <li>"bottle" - do you hear a 't' sound in the middle?</li>
+                                </ul>
+                            </li>
+                            <li><strong>Record Yourself:</strong> Say these words in your normal voice</li>
+                            <li><strong>Try to Imitate:</strong> Can you copy one of the other accents?</li>
+                        </ol>
+                        
+                        <p><strong>Sound Patterns to Notice:</strong></p>
+                        <ul>
+                            <li>Which sounds get dropped or added?</li>
+                            <li>Which words get stressed differently?</li>
+                            <li>How does the melody of speech change?</li>
+                        </ul>
+
+                        <h4>🔤 Activity 4: Minimal Pair Games</h4>
+                        <p><strong>Challenge:</strong> Train your ears to hear tiny differences that change meaning.</p>
+                        
+                        <p><strong>Round 1 - Can You Hear the Difference?</strong></p>
+                        <ul>
+                            <li>ship/sheep</li>
+                            <li>bit/bet</li>
+                            <li>pan/ban</li>
+                            <li>rice/rise</li>
+                        </ul>
+                        
+                        <p><strong>Round 2 - Create Your Own:</strong></p>
+                        <ul>
+                            <li>Find 5 more word pairs where changing one sound changes the meaning</li>
+                            <li>Test them on a friend - can they hear the difference?</li>
+                            <li>Which ones are hardest for people to distinguish?</li>
+                        </ul>
+
+                        <h3>Module 3: Building Blocks of Meaning</h3>
+                        
+                        <h4>🔧 Activity 5: Word Dissection Lab</h4>
+                        <p><strong>Your Mission:</strong> Take apart complex words to see how they're built.</p>
+                        
+                        <p><strong>Practice Words:</strong></p>
+                        <ol>
+                            <li><strong>"unbelievable"</strong> - Break it down: un- + believe + -able</li>
+                            <li><strong>"redoing"</strong> - Your turn: re- + do + -ing</li>
+                            <li><strong>"friendship"</strong> - What parts can you find?</li>
+                        </ol>
+                        
+                        <p><strong>Now Try These Challenge Words:</strong></p>
+                        <ul>
+                            <li>internationalization</li>
+                            <li>antidisestablishmentarianism</li>
+                            <li>supercalifragilisticexpialidocious</li>
+                        </ul>
+                        
+                        <p><strong>Create Your Own:</strong></p>
+                        <ul>
+                            <li>Make up a new word by combining parts: un- + friend + -ify = "unfriendify"</li>
+                            <li>What would your made-up word mean?</li>
+                            <li>Create 3 more made-up words that could actually make sense</li>
+                        </ul>
+
+                        <h4>🏗️ Activity 6: Sentence Architecture</h4>
+                        <p><strong>Challenge:</strong> Build and analyze different sentence structures.</p>
+                        
+                        <p><strong>Basic Building Blocks:</strong></p>
+                        <ul>
+                            <li>Subject (who/what): The cat, My sister, Everyone</li>
+                            <li>Verb (action): jumped, is sleeping, will arrive</li>
+                            <li>Object (receiver): the mouse, loudly, tomorrow</li>
+                        </ul>
+                        
+                        <p><strong>Construction Challenge:</strong></p>
+                        <ol>
+                            <li>Build 5 different sentences using: cat, sleeping, sofa</li>
+                            <li>Make one sentence that's really long (at least 15 words)</li>
+                            <li>Make one sentence that has the same meaning but different structure</li>
+                            <li>Find a sentence from a news article and identify its main parts</li>
+                        </ol>
+
+                        <h3>Module 4: Meaning in Context</h3>
+                        
+                        <h4>🕵️ Activity 7: Hidden Meanings Detective</h4>
+                        <p><strong>Your Mission:</strong> Discover how context changes what people really mean.</p>
+                        
+                        <p><strong>Scenario Analysis:</strong> What do these really mean?</p>
+                        <ol>
+                            <li>Your friend says "Nice haircut!" with different tones - compliment or sarcasm?</li>
+                            <li>"Can you pass the salt?" - Are they asking about your ability or requesting action?</li>
+                            <li>"It's getting cold in here" - Complaint about temperature or request to close window?</li>
+                        </ol>
+                        
+                        <p><strong>Context Experiment:</strong></p>
+                        <ul>
+                            <li>Say "That's interesting" in 3 different ways (excited, bored, suspicious)</li>
+                            <li>Record yourself or practice with someone</li>
+                            <li>How does your voice, face, and situation change the meaning?</li>
+                        </ul>
+
+                        <h3>Module 5: Language and Society</h3>
+                        
+                        <h4>🌍 Activity 8: Language Variation Exploration</h4>
+                        <p><strong>Your Mission:</strong> Discover how the same language changes across different groups and places.</p>
+                        
+                        <p><strong>Regional Differences:</strong></p>
+                        <ul>
+                            <li>How do you say: soda/pop/soft drink?</li>
+                            <li>What about: shopping cart/trolley/buggy?</li>
+                            <li>And: sneakers/tennis shoes/trainers?</li>
+                        </ul>
+                        
+                        <p><strong>Code-Switching Investigation:</strong></p>
+                        <ol>
+                            <li>Notice how you talk differently to: friends, parents, teachers, strangers</li>
+                            <li>What words do you use with friends that you wouldn't use with grandparents?</li>
+                            <li>Do you switch languages, dialects, or just formality levels?</li>
+                        </ol>
+
+                        <h3>Module 6: Language in Action</h3>
+                        
+                        <h4>🎯 Activity 9: Design a Language Learning Game</h4>
+                        <p><strong>Your Mission:</strong> Create something that helps people learn language better.</p>
+                        
+                        <p><strong>Game Design Challenge:</strong></p>
+                        <ol>
+                            <li>Pick one language skill: pronunciation, vocabulary, grammar, or conversation</li>
+                            <li>Design a simple game or activity that makes learning fun</li>
+                            <li>Test it with someone - does it work?</li>
+                            <li>What would make it better?</li>
+                        </ol>
+                        
+                        <p><strong>Examples for Inspiration:</strong></p>
+                        <ul>
+                            <li>Pronunciation: Mirror practice with tongue twisters</li>
+                            <li>Vocabulary: Image association games</li>
+                            <li>Grammar: Sentence building with story prompts</li>
+                            <li>Conversation: Role-play scenarios</li>
+                        </ul>
+
+                        <h3>🏆 Final Project Options</h3>
+                        <p>Choose one of these projects to show everything you've learned:</p>
+                        
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-md); margin: var(--spacing-md) 0;">
+                            <div style="border: 1px solid var(--gray-300); border-radius: var(--radius-md); padding: var(--spacing-md);">
+                                <h4>🎥 Language Documentary</h4>
+                                <p>Create a 5-minute video exploring one aspect of language (accents, slang, emoji use, etc.)</p>
+                            </div>
+                            <div style="border: 1px solid var(--gray-300); border-radius: var(--radius-md); padding: var(--spacing-md);">
+                                <h4>📱 App Proposal</h4>
+                                <p>Design a language learning app that addresses a real problem you've identified</p>
+                            </div>
+                            <div style="border: 1px solid var(--gray-300); border-radius: var(--radius-md); padding: var(--spacing-md);">
+                                <h4>🗺️ Language Map</h4>
+                                <p>Create a visual guide to language variation in your community or region</p>
+                            </div>
+                            <div style="border: 1px solid var(--gray-300); border-radius: var(--radius-md); padding: var(--spacing-md);">
+                                <h4>📖 Research Study</h4>
+                                <p>Investigate a language question that interests you and present your findings</p>
+                            </div>
+                        </div>
+                        
+                        <h3>📚 Quick Reference</h3>
+                        <div style="background: var(--gray-50); padding: var(--spacing-md); border-radius: var(--radius-md);">
+                            <h4>Key Terms to Remember:</h4>
+                            <ul style="columns: 2; gap: var(--spacing-xl);">
+                                <li><strong>Phonetics:</strong> Study of speech sounds</li>
+                                <li><strong>Phonology:</strong> Sound patterns in language</li>
+                                <li><strong>Morphology:</strong> Structure of words</li>
+                                <li><strong>Syntax:</strong> Sentence structure</li>
+                                <li><strong>Semantics:</strong> Word and sentence meaning</li>
+                                <li><strong>Pragmatics:</strong> Meaning in context</li>
+                                <li><strong>Sociolinguistics:</strong> Language in society</li>
+                                <li><strong>Dialect:</strong> Regional language variety</li>
+                                <li><strong>Code-switching:</strong> Changing language styles</li>
+                                <li><strong>IPA:</strong> International Phonetic Alphabet</li>
+                            </ul>
+                        </div>
+                        
+                        <div style="text-align: center; margin-top: var(--spacing-2xl); padding-top: var(--spacing-xl); border-top: 2px solid var(--gray-200);">
+                            <p style="font-style: italic; color: var(--gray-600);">🎓 Congratulations on completing the Linguistics Program! You now have practical skills to analyze and understand how language works in the real world.</p>
+                        </div>
+                    </div>
+                    
+                    <div style="text-align: center; margin-top: var(--spacing-lg); color: var(--gray-500); font-size: 0.875rem;">
+                        <p>📝 <em>Scroll within the workbook above to access all learning activities and exercises</em></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2 class="heading-lg">Experience the Program</h2>
+                <p class="body-lg">This curriculum is a living document, designed to evolve with student feedback and changing linguistic landscapes.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" data-section="modules">
+                        <span>Explore Modules</span>
+                    </button>
+                    <button class="btn btn-primary" data-section="document">
+                        <span>View Workbook</span>
+                    </button>
+                    <button class="btn btn-secondary" onclick="downloadProgram()">
+                        <span>Download PDF Workbook</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2025 Updated Linguistics Program. Cultivating adaptable language users for the 21st century.</p>
+            <p style="margin-top: var(--spacing-sm); font-size: 0.875rem; opacity: 0.8;">Brought to you by <strong>Sofiane Lamraoui</strong> and <strong>Scout AI</strong></p>
+        </footer>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18,15 12,9 6,15"></polyline>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
